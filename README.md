@@ -87,7 +87,7 @@ Laundry-System/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/sameeramarjinta1580/laundry-System.git
+git clone https://github.com/yashamarjinta-afk/laundry-System.git
 cd laundry-System
 ```
 
@@ -205,7 +205,7 @@ Example:
 ## Yash Amarjinta
 
 GitHub:
-[https://github.com/sameeramarjinta1580](https://github.com/yashamarjinta-afk)
+[https://github.com/yashamarjinta-afk](https://github.com/yashamarjinta-afk)
 
 ---
 
