@@ -202,10 +202,10 @@ Example:
 
 # Author
 
-## Sameer Amarjinta
+## Yash Amarjinta
 
 GitHub:
-[https://github.com/sameeramarjinta1580](https://github.com/sameeramarjinta1580)
+[https://github.com/sameeramarjinta1580](https://github.com/yashamarjinta-afk)
 
 ---
 
